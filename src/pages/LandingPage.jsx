@@ -20,7 +20,7 @@ export function LandingPage() {
   const hasProfile = typeof window !== 'undefined' ? localStorage.getItem('selectedProfile') !== null : false;
 
   const handleNavigate = (path) => {
-    // If trying to access locked pages without profile, redirect to profile
+    // Ifffff trying to access locked pages without profile, redirect to profile
     if ((path === '/prava' || path === '/simulator') && !hasProfile) {
       navigate('/profil');
     } else {
